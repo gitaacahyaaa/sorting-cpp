@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build file aktif (g++)",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-std=c++17", "-g", "-Wall",
+        "${file}",
+        "-o", "${fileDirname}/out/${fileBasenameNoExtension}"
+      ],
+      "options": { "cwd": "${fileDirname}" },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"],
+      "presentation": { "reveal": "always", "panel": "shared" }
+    }
+  ]
+}
